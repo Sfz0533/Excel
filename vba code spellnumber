@@ -1,4 +1,4 @@
-Function SpellIndian(ByVal MyNumber)
+Function SpellNumber(ByVal MyNumber)
     Dim Rupees, Paise, Temp
     Dim DecimalPlace, Count
     ReDim Place(9) As String
@@ -56,7 +56,7 @@ Function SpellIndian(ByVal MyNumber)
             Paise = " and " & Paise & " Paise Only"
     End Select
     
-    SpellIndian = Application.WorksheetFunction.Trim(Rupees & Paise)
+    SpellNumber = Application.WorksheetFunction.Trim(Rupees & Paise)
 End Function
 
 Private Function GetHundreds(ByVal MyNumber)
